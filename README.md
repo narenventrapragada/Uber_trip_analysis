@@ -108,7 +108,7 @@ Uber-Trip-Analysis/
 ![Time Analysis]([./Screenshots/Screenshot2.png](https://github.com/narenventrapragada/Uber_trip_analysis/blob/main/Screenshot%202025-09-09%20111230.png))  
 
 ### **Details View**  
-![Details](./Screenshots/Screenshot3.png)  
+![Details]([./Screenshots/Screenshot3.png](https://github.com/narenventrapragada/Uber_trip_analysis/blob/main/Screenshot%202025-09-09%20111414.png))  
 
 ---
 
