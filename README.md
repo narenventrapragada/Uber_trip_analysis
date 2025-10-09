@@ -114,5 +114,4 @@ Uber-Trip-Analysis/
 
 ## 👨‍💻 Author  
 **Naren Ventrapragada**  
-- 📧 [Your Email]  
-- 🌐 [Your GitHub/Portfolio Link]  
+- 📧 ventrapragadanaren@gmail.com  
